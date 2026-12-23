@@ -12,6 +12,8 @@ import os
 
 # Final after pairwise polish: same fossil punch, two words fewer,
 # colon turns the note into a deadpan measurement readout.
+# Editor pass: "Geological" sets the timescale, the fossil-per-hour
+# rate quantifies the crawl without spending extra words.
 ENTRY = "Geological. Loading bar: one fossil per hour."
 
 
